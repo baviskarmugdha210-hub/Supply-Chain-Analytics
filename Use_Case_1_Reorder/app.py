@@ -1,4 +1,11 @@
+'''
+Company Name  : Crevavi Technologies
+Author        : Mugdha Sunil Baviskar
+POC           : Intelligent Supply Chain Analytics Platform
+Technologies Used: Python, Streamlit, Pandas, NumPy, Matplotlib, CSV
+Date          : 13-11-2026
 
+'''
 from pathlib import Path
 import html
 import pandas as pd
